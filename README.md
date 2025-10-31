@@ -1,70 +1,95 @@
-# Getting Started with Create React App
+Task Tracker with Smart Insights
+This is the frontend client application for the THWORKS system — a productivity/tracking web-app which helps users
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+manage tasks, habits, priorities and view insights.
 
-## Available Scripts
+The app is a Single-Page Application (SPA) using React and modern CSS, designed for clean UI and efficient state management.
 
-In the project directory, you can run:
+The frontend interacts with a backend API (for example at http://localhost:3000/api) which handles user authentication task/habit management and insights.
 
-### `npm start`
+Features
+🔐 Authentication flow: Sign up / Log in, token-based (JWT) stored in localStorage.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+📋 Task/Habit CRUD: Add, view, edit, delete tasks or habits.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🔍 Filtering & Sorting: Filter by status (e.g., Open / In Progress / Done) and priority (Low / Medium / High); sort by due date or other criteria.
 
-### `npm test`
+📊 Dynamic Insights Panel: View summary statistics like number of open tasks, upcoming tasks, priority breakdown.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🎨 Clean UI/UX: Styled with earth-toned design and user-friendly interface.
 
-### `npm run build`
+✅ Responsive design: Works well on different screen sizes.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Tech Stack
+Frontend: React.js (functional components + hooks)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Styling: Regular CSS (or SCSS if applicable)
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Build Tooling: Vite / Create React App (depending on setup)
 
-### `npm run eject`
+HTTP/Api: Fetch/Axios + custom API helper
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+State Management: React built-in state & context (or Redux if applicable)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Auth: JWT token stored in localStorage, protected routes
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Linting/Formatting: ESLint + Prettier (configured)
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Getting Started
+Prerequisites
+Node.js (v14 or higher)
 
-## Learn More
+npm (v6 or higher) or yarn
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+A running backend API (for example http://localhost:3000/api) with routes for auth & tasks/habits
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Installation
+Clone repository
+git clone https://github.com/ibrahim9492/THworks_Assignment.git
 
-### Code Splitting
+cd THworks_Assignment
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Install dependencies
+npm install
 
-### Analyzing the Bundle Size
+or
+yarn install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Running Locally
+npm run dev
 
-### Making a Progressive Web App
+or
+yarn dev
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Usage
+Open the app in the browser.
 
-### Advanced Configuration
+Register a new user or login with an existing account.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Upon successful login you'll be taken to the dashboard where you can:
 
-### Deployment
+Create a new task/habit via the TaskForm.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+View all tasks/habits in TaskList, filter by status/priority, sort by due date, inline edit (status, priority, etc.).
 
-### `npm run build` fails to minify
+Check out the InsightsPanel to view real-time summary: open tasks count, upcoming tasks, priority breakdown.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Logout to end the session (clears token, returns to login screen).
+
+Contributing
+Contributions are welcome! If you’d like to contribute:
+
+Fork the repository
+
+Create a feature branch (git checkout -b feature/YourFeature)
+
+Commit your changes (git commit -m 'Add some feature')
+
+Push to the branch (git push origin feature/YourFeature)
+
+Open a Pull Request describing your changes
+
+Please make sure your code follows the existing style, write appropriate tests (if applicable), and update the documentation.
+
+License
+Distributed under the MIT License. See LICENSE for more information.
